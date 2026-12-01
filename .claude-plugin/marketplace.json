@@ -1,0 +1,22 @@
+{
+  "name": "qii67",
+  "owner": {
+    "name": "qii67",
+    "url": "https://github.com/qii67"
+  },
+  "description": "Minimalist manual-invoked agent workflow skills.",
+  "plugins": [
+    {
+      "name": "qii67-skills",
+      "source": "./",
+      "description": "Curated manual-only workflow skills: grill, to-spec, implement, interrogate, deslop, unslop, handoff.",
+      "category": "engineering",
+      "keywords": [
+        "engineering",
+        "productivity",
+        "skills",
+        "workflow"
+      ]
+    }
+  ]
+}

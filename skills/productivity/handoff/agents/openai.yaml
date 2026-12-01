@@ -1,0 +1,5 @@
+interface:
+  display_name: "Handoff"
+  short_description: "Compact session state into a handoff doc"
+policy:
+  allow_implicit_invocation: false

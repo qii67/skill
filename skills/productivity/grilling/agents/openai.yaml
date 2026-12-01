@@ -1,0 +1,5 @@
+interface:
+  display_name: "Grilling"
+  short_description: "Design-tree interview engine for grill"
+policy:
+  allow_implicit_invocation: false

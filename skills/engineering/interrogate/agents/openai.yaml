@@ -1,0 +1,5 @@
+interface:
+  display_name: "Interrogate"
+  short_description: "Adversarial review backed by real repro runs"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Code Review"
+  short_description: "Two-axis diff review against repo standards and spec"
+policy:
+  allow_implicit_invocation: false
