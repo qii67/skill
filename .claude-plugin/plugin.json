@@ -1,0 +1,31 @@
+{
+  "name": "qii67-skills",
+  "version": "0.1.0",
+  "description": "Lightweight, manual-only agent workflow skills curated from mattpocock/skills and cursor/pstack.",
+  "repository": "https://github.com/qii67/skill",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "workflow",
+    "grill",
+    "to-spec",
+    "implement",
+    "tdd",
+    "interrogate",
+    "deslop",
+    "unslop",
+    "handoff"
+  ],
+  "skills": [
+    "./skills/productivity/grill",
+    "./skills/productivity/grilling",
+    "./skills/productivity/unslop",
+    "./skills/productivity/handoff",
+    "./skills/engineering/to-spec",
+    "./skills/engineering/implement",
+    "./skills/engineering/tdd",
+    "./skills/engineering/code-review",
+    "./skills/engineering/interrogate",
+    "./skills/engineering/deslop"
+  ]
+}
