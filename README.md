@@ -42,21 +42,37 @@
 
 ---
 
-## 安装与卸载
+## 拉取与安装
 
-### 1. 本机软链接安装（推荐，改文件实时生效）
+### 1. 克隆仓库 + 软链接安装（推荐，全客户端通用 & 改文件实时生效）
 
 ```bash
+git clone https://github.com/qii67/skill.git
+cd skill
 ./scripts/install.sh
 ```
 
-- 默认将 `productivity/` 与 `engineering/` 下的技能按单目录拍平软链接至 `~/.agents/skills/`（Antigravity / Codex / Cursor / Herdr 共用）与 `~/.claude/skills/`（Claude Code 专用），不会触碰这两个目录里已有的其他技能。
-- 查看状态：`./scripts/install.sh --status`
-- 卸载清理：`./scripts/install.sh --uninstall`
+- 默认将 `productivity/` 与 `engineering/` 下的技能拍平软链接至 `~/.agents/skills/`（Antigravity / Codex / Cursor / Herdr 共用）与 `~/.claude/skills/`（Claude Code 专用），不会触碰这两个目录里已有的其他技能。
+- 常用管理命令：
+  ```bash
+  ./scripts/install.sh --status      # 查看软链状态
+  ./scripts/install.sh --force       # 覆盖同名旧软链
+  ./scripts/install.sh --uninstall   # 卸载并清理本仓库软链
+  ```
 
-### 2. 换机 / 远程机器插件安装
+### 2. 免手动管理目录（换机 / 临时环境快速拉取）
 
-仓库内置 `.claude-plugin/` 索引清单，换机时可直接通过插件市场挂载 `qii67/skill`。
+- **跨客户端 CLI 一键安装（`npx skills`）**：
+  ```bash
+  npx skills add qii67/skill -g
+  ```
+- **Claude Code 插件市场挂载**：
+  在 Claude Code 中依次执行：
+  ```text
+  /plugin marketplace add qii67/skill
+  /plugin install qii67-skills@qii67
+  ```
+  > 注：Claude Code 插件挂载模式下命令带命名空间前缀（如 `/qii67-skills:grill`）；若偏好直接输入短命令 `/grill`，推荐使用方式 1。
 
 ---
 
