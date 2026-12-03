@@ -9,12 +9,13 @@
     {
       "name": "qii67-skills",
       "source": "./",
-      "description": "Curated manual-only workflow skills: grill, to-spec, implement, interrogate, deslop, unslop, handoff, diagram-design.",
+      "description": "Curated manual-only workflow skills: grill, to-spec, implement, interrogate, deslop, unslop, handoff, diagram-design, socratic-tutor, feynman-technique.",
       "category": "engineering",
       "keywords": [
         "engineering",
         "productivity",
         "design",
+        "learning",
         "skills",
         "workflow"
       ]

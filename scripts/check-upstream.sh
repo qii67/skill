@@ -17,6 +17,12 @@ git -C "$WORK_DIR/cursor-plugins" sparse-checkout set \
 git clone --quiet --depth 1 --filter=blob:none --sparse https://github.com/cathrynlavery/diagram-design.git "$WORK_DIR/diagram-design"
 git -C "$WORK_DIR/diagram-design" sparse-checkout set \
   skills/diagram-design >/dev/null 2>&1
+git clone --quiet --depth 1 --filter=blob:none --sparse https://github.com/janestreet/agent_skills.git "$WORK_DIR/janestreet"
+git -C "$WORK_DIR/janestreet" sparse-checkout set \
+  socratic-tutor >/dev/null 2>&1
+git clone --quiet --depth 1 --filter=blob:none --sparse https://github.com/guicortei/feynman-technique.git "$WORK_DIR/feynman-technique"
+git -C "$WORK_DIR/feynman-technique" sparse-checkout set \
+  skills/feynman-technique >/dev/null 2>&1
 
 # Format: local_rel_path|upstream_abs_path|upstream_label
 MAPPINGS=(
@@ -31,6 +37,8 @@ MAPPINGS=(
   "skills/engineering/interrogate|$WORK_DIR/cursor-plugins/pstack/skills/interrogate|cursor/plugins:pstack/interrogate"
   "skills/engineering/deslop|$WORK_DIR/cursor-plugins/cursor-team-kit/skills/deslop|cursor/plugins:cursor-team-kit/deslop"
   "skills/design/diagram-design|$WORK_DIR/diagram-design/skills/diagram-design|cathrynlavery/diagram-design:diagram-design"
+  "skills/learning/socratic-tutor|$WORK_DIR/janestreet/socratic-tutor|janestreet/agent_skills:socratic-tutor"
+  "skills/learning/feynman-technique|$WORK_DIR/feynman-technique/skills/feynman-technique|guicortei/feynman-technique:feynman-technique"
 )
 
 echo ""
@@ -45,9 +53,9 @@ for entry in "${MAPPINGS[@]}"; do
   upstream_file="$upstream_dir/SKILL.md"
 
   if diff -u "$upstream_file" "$local_file" >/dev/null 2>&1; then
-    printf "  [identical] %-14s (%s)\n" "$skill_name" "$label"
+    printf "  [identical] %-18s (%s)\n" "$skill_name" "$label"
   else
-    printf "  [diverged]  %-14s (%s)\n" "$skill_name" "$label"
+    printf "  [diverged]  %-18s (%s)\n" "$skill_name" "$label"
     if [[ -n "$FILTER_SKILL" ]]; then
       echo "----------------------------------------"
       diff -u "$upstream_file" "$local_file" || true

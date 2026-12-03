@@ -16,7 +16,10 @@
     "unslop",
     "handoff",
     "design",
-    "diagram-design"
+    "diagram-design",
+    "learning",
+    "socratic-tutor",
+    "feynman-technique"
   ],
   "skills": [
     "./skills/productivity/grill",
@@ -29,6 +32,8 @@
     "./skills/engineering/code-review",
     "./skills/engineering/interrogate",
     "./skills/engineering/deslop",
-    "./skills/design/diagram-design"
+    "./skills/design/diagram-design",
+    "./skills/learning/socratic-tutor",
+    "./skills/learning/feynman-technique"
   ]
 }

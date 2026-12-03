@@ -2,7 +2,7 @@
 
 一套遵循**「100% 手动按需点名、零全局劫持、轻量高信噪比」**的跨客户端 Agent 工作流技能集（兼容 Claude Code、Codex、Cursor、Antigravity 及 Herdr/Orca）。
 
-精选自 [`mattpocock/skills`](https://github.com/mattpocock/skills)、[`cursor/plugins (pstack)`](https://github.com/cursor/plugins/tree/main/pstack/skills) 与 [`cathrynlavery/diagram-design`](https://github.com/cathrynlavery/diagram-design)，去除外部 Issue Tracker 强绑定与跨客户端冲突，开箱即用。
+精选自 [`mattpocock/skills`](https://github.com/mattpocock/skills)、[`cursor/plugins (pstack)`](https://github.com/cursor/plugins/tree/main/pstack/skills)、[`cathrynlavery/diagram-design`](https://github.com/cathrynlavery/diagram-design)、[`janestreet/agent_skills`](https://github.com/janestreet/agent_skills) 与 [`guicortei/feynman-technique`](https://github.com/guicortei/feynman-technique)，去除外部 Issue Tracker 强绑定与跨客户端冲突，开箱即用。
 
 ---
 
@@ -44,6 +44,13 @@
 | :--- | :--- | :--- |
 | **`/diagram-design`** | `cathrynlavery/diagram-design` | 出版级工程架构图、时序图、流程图等 54 种图表（单文件 HTML+SVG/PNG，支持 Mermaid/Draw.io/Excalidraw 导入重绘） |
 
+### `skills/learning/`（深度学习与费曼理解）
+
+| 命令 | 来源 | 作用 |
+| :--- | :--- | :--- |
+| **`/socratic-tutor`** | `janestreet/socratic-tutor` | 苏格拉底式一对一追问教学：诊断定级、0–5 级技能图谱、间隔复习与终局综合考核 |
+| **`/feynman-technique`** | `guicortei/feynman-technique` | 费曼学习法：先讲机制再给术语、诚实类比、阶梯式深入，或反推式排查自身理解盲区 |
+
 > `skills/in-progress/` 用于存放试验中的半成品草稿，安装脚本与插件清单默认跳过。
 
 ---
@@ -58,7 +65,7 @@ cd skill
 ./scripts/install.sh
 ```
 
-- 默认将 `productivity/`、`engineering/` 与 `design/` 下的技能拍平软链接至 `~/.agents/skills/`（Antigravity / Codex / Cursor / Herdr 共用）与 `~/.claude/skills/`（Claude Code 专用），不会触碰这两个目录里已有的其他技能。
+- 默认将 `productivity/`、`engineering/`、`design/` 与 `learning/` 下的技能拍平软链接至 `~/.agents/skills/`（Antigravity / Codex / Cursor / Herdr 共用）与 `~/.claude/skills/`（Claude Code 专用），不会触碰这两个目录里已有的其他技能。
 - 常用管理命令：
   ```bash
   ./scripts/install.sh --status      # 查看软链状态
@@ -91,7 +98,7 @@ cd skill
 3. **跟进上游原作者仓库更新**：
    因为我们对 `to-spec`（纯本地化）、`implement`（务实 TDD + 相对路径直读）、`interrogate`（免私有配置内联）做了定制适配，请使用内置比对脚本查看上游变化，择优合入而非全量覆盖：
    ```bash
-   # 查看全部 11 个技能与上游最新版的差异概览
+   # 查看全部 13 个技能与上游最新版的差异概览
    ./scripts/check-upstream.sh
 
    # 查看某一个技能（如 tdd 或 unslop）与上游的完整 diff
