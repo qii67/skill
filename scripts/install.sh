@@ -2,7 +2,7 @@
 set -euo pipefail
 
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-PROMOTED_BUCKETS=("productivity" "engineering")
+PROMOTED_BUCKETS=("productivity" "engineering" "design")
 DEFAULT_TARGETS=(
   "$HOME/.agents/skills"
   "$HOME/.claude/skills"
@@ -16,7 +16,7 @@ usage() {
   cat <<EOF
 Usage: $(basename "$0") [options]
 
-Symlinks promoted skills (productivity/ & engineering/) flat into global agent skill directories.
+Symlinks promoted skills (productivity/, engineering/ & design/) flat into global agent skill directories.
 Skills in skills/in-progress/ are intentionally skipped.
 
 Options:

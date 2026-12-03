@@ -14,7 +14,9 @@
     "interrogate",
     "deslop",
     "unslop",
-    "handoff"
+    "handoff",
+    "design",
+    "diagram-design"
   ],
   "skills": [
     "./skills/productivity/grill",
@@ -26,6 +28,7 @@
     "./skills/engineering/tdd",
     "./skills/engineering/code-review",
     "./skills/engineering/interrogate",
-    "./skills/engineering/deslop"
+    "./skills/engineering/deslop",
+    "./skills/design/diagram-design"
   ]
 }

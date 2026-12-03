@@ -9,11 +9,12 @@
     {
       "name": "qii67-skills",
       "source": "./",
-      "description": "Curated manual-only workflow skills: grill, to-spec, implement, interrogate, deslop, unslop, handoff.",
+      "description": "Curated manual-only workflow skills: grill, to-spec, implement, interrogate, deslop, unslop, handoff, diagram-design.",
       "category": "engineering",
       "keywords": [
         "engineering",
         "productivity",
+        "design",
         "skills",
         "workflow"
       ]

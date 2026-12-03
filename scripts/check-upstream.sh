@@ -14,6 +14,9 @@ git -C "$WORK_DIR/cursor-plugins" sparse-checkout set \
   pstack/skills/interrogate \
   pstack/skills/unslop \
   cursor-team-kit/skills/deslop >/dev/null 2>&1
+git clone --quiet --depth 1 --filter=blob:none --sparse https://github.com/cathrynlavery/diagram-design.git "$WORK_DIR/diagram-design"
+git -C "$WORK_DIR/diagram-design" sparse-checkout set \
+  skills/diagram-design >/dev/null 2>&1
 
 # Format: local_rel_path|upstream_abs_path|upstream_label
 MAPPINGS=(
@@ -27,6 +30,7 @@ MAPPINGS=(
   "skills/engineering/code-review|$WORK_DIR/mattpocock/skills/engineering/code-review|mattpocock/skills:code-review"
   "skills/engineering/interrogate|$WORK_DIR/cursor-plugins/pstack/skills/interrogate|cursor/plugins:pstack/interrogate"
   "skills/engineering/deslop|$WORK_DIR/cursor-plugins/cursor-team-kit/skills/deslop|cursor/plugins:cursor-team-kit/deslop"
+  "skills/design/diagram-design|$WORK_DIR/diagram-design/skills/diagram-design|cathrynlavery/diagram-design:diagram-design"
 )
 
 echo ""
